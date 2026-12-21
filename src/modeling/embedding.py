@@ -26,9 +26,9 @@ def compute_umap(matrix: np.ndarray, n_neighbors: int, min_dist: float, seed: in
     np.ndarray
         Matriz ``(n, 2)`` com as coordenadas.
     """
-    import umap  # importação sob demanda: carregar numba/umap é lento  # noqa: PLC0415
+    from umap.umap_ import UMAP  # importação sob demanda: carregar numba/umap é lento  # noqa: PLC0415
 
-    reducer = umap.UMAP(
+    reducer = UMAP(
         n_components=2,
         n_neighbors=min(n_neighbors, len(matrix) - 1),
         min_dist=min_dist,
