@@ -9,7 +9,7 @@ name = "radar-educacao-municipal"
 version = "0.1.0"
 description = "Tipologias de municípios brasileiros a partir do Censo Escolar, IDEB e IBGE, com análise espacial (Moran e LISA)."
 readme = "README.md"
-requires-python = ">=3.10"
+requires-python = ">=3.10, <3.15"
 license = { text = "MIT" }
 authors = [{ name = "Luan Freitas", email = "luan.mgf@gmail.com" }]
 keywords = [
