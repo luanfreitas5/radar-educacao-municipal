@@ -4,7 +4,7 @@
 [![codecov](https://codecov.io/gh/luanfreitas5/radar-educacao-municipal/graph/badge.svg)](https://codecov.io/gh/luanfreitas5/radar-educacao-municipal)
 [![docs](https://github.com/luanfreitas5/radar-educacao-municipal/actions/workflows/docs.yml/badge.svg)](https://luanfreitas5.github.io/radar-educacao-municipal/)
 [![License](https://img.shields.io/github/license/luanfreitas5/radar-educacao-municipal)](LICENSE)
-![Python](https://img.shields.io/badge/python-3.10%20%7C%203.11%20%7C%203.12%20%7C%203.13-blue) <!-- = matriz do CI (tests.yml) -->
+![Python](https://img.shields.io/badge/python-3.10%20%7C%203.11%20%7C%203.12%20%7C%203.13%20%7C%203.14-blue) <!-- = matriz do CI (tests.yml) -->
 
 ![Radar da Educação Municipal](banner/educacao.png)
 
